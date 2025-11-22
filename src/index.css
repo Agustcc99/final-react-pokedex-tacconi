@@ -1,0 +1,70 @@
+/* ======== ESTILOS GENERALES ======== */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5; /* Fondo gris suave */
+    color: #1b1b1b; /* Texto oscuro */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  
+  /* ======== HEADER TEMA POKÉDEX ======== */
+  
+  .app-header {
+    padding: 1rem;
+    border-bottom: 1px solid #333;
+    background-color: #1b1b1b; /* negro */
+  }
+  
+  .app-header nav a {
+    color: #f5f5f5;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease, transform 0.2s ease;
+  }
+  
+  .app-header nav a:hover {
+    color: #ef4036; /* rojo pokedex */
+    transform: translateY(-1px);
+  }
+  
+  /* ======== BOTONES ======== */
+  
+  .btn-primary {
+    background-color: #ef4036; /* rojo intenso */
+    border-color: #ef4036;
+  }
+  
+  .btn-primary:hover,
+  .btn-primary:focus {
+    background-color: #d5372f;
+    border-color: #d5372f;
+  }
+  
+  .btn-outline-secondary {
+    color: #1b1b1b;
+    border-color: #1b1b1b;
+  }
+  
+  .btn-outline-secondary:hover {
+    background-color: #1b1b1b;
+    color: #f5f5f5;
+  }
+  
+  /* ======== CARDS ======== */
+  
+  .card {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  }
+  
+  .card-hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+  }
+  
